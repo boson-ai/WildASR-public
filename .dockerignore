@@ -1,0 +1,16 @@
+.git
+.gitignore
+.vscode
+.pytest_cache
+.ruff_cache
+__pycache__
+**/__pycache__
+
+artifacts
+
+*.parquet
+*.arrow
+*.jsonl
+
+.env
+run_eval/.env

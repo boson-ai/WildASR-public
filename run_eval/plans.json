@@ -1,0 +1,832 @@
+{
+  "accent/run_eval_deepgram_v2": {
+    "model_name": "deepgram_v2",
+    "data_dir": "data/",
+    "result_root": "results/deepgram_v2",
+    "max_parallel": 4,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "DEEPGRAM_API_KEY": "${DEEPGRAM_API_KEY}"
+    },
+    "inline_env_vars": {
+      "DEEPGRAM_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "accent/run_eval_gemini_2.5_pro": {
+    "model_name": "gemini-2.5-pro",
+    "data_dir": "data/",
+    "result_root": "results/gemini-2.5-pro",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "accent/run_eval_gemini_3_pro": {
+    "model_name": "gemini-3-pro-preview",
+    "data_dir": "data/",
+    "result_root": "results/gemini-3-pro-preview",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "accent/run_eval_gpt-4o-transcribe": {
+    "model_name": "gpt-4o-transcribe",
+    "data_dir": "data/",
+    "result_root": "results/gpt-4o-transcribe",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "OPENAI_API_KEY": "${OPENAI_API_KEY}"
+    },
+    "inline_env_vars": {
+      "OPENAI_ASR_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "accent/run_eval_gpt-audio": {
+    "model_name": "gpt-audio",
+    "data_dir": "data/",
+    "result_root": "results/gpt-audio",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "OPENAI_API_KEY": "${OPENAI_API_KEY}"
+    },
+    "inline_env_vars": {
+      "OPENAI_ASR_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "accent/run_eval_qwen_2_audio": {
+    "model_name": "qwen2-audio",
+    "data_dir": "data/",
+    "result_root": "results/qwen2-audio",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {},
+    "inline_env_vars": {},
+    "accelerate": {
+      "config_file": "run_eval/default-accelerate.yml"
+    }
+  },
+  "accent/run_eval_scribe_v1": {
+    "model_name": "scribe_v1",
+    "data_dir": "data/",
+    "result_root": "results/scribe_v1",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "ELEVENLABS_API_KEY": "${ELEVENLABS_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "accent/run_eval_whisper_large_v3": {
+    "model_name": "whisper-large-v3",
+    "data_dir": "data/",
+    "result_root": "results/whisper-large-v3",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {},
+    "inline_env_vars": {},
+    "accelerate": {
+      "config_file": "run_eval/default-accelerate.yml"
+    }
+  },
+  "accent_tts/run_eval_qwen_2_audio": {
+    "model_name": "qwen2-audio",
+    "data_dir": "data/",
+    "result_root": "results/qwen2-audio",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {},
+    "inline_env_vars": {},
+    "accelerate": {
+      "config_file": "run_eval/default-accelerate.yml"
+    }
+  },
+  "accent_tts/run_eval_whisper_large_v3": {
+    "model_name": "whisper-large-v3",
+    "data_dir": "data/",
+    "result_root": "results/whisper-large-v3",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {},
+    "inline_env_vars": {},
+    "accelerate": {
+      "config_file": "run_eval/default-accelerate.yml"
+    }
+  },
+  "fleurs/run_eval_deepgram_v2": {
+    "model_name": "deepgram_v2",
+    "data_dir": "data/",
+    "result_root": "results/deepgram_v2",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "fleurs",
+    "env_exports": {
+      "DEEPGRAM_API_KEY": "${DEEPGRAM_API_KEY}"
+    },
+    "inline_env_vars": {
+      "DEEPGRAM_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "fleurs/run_eval_gemini_2.5_pro": {
+    "model_name": "gemini-2.5-pro",
+    "data_dir": "data/",
+    "result_root": "results/gemini-2.5-pro",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "fleurs",
+    "env_exports": {
+      "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+    },
+    "inline_env_vars": {
+      "DEEPGRAM_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "fleurs/run_eval_gemini_3_pro": {
+    "model_name": "gemini-3-pro-preview",
+    "data_dir": "data/",
+    "result_root": "results/gemini-3-pro-preview",
+    "max_parallel": 4,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "fleurs",
+    "env_exports": {
+      "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "fleurs/run_eval_gpt-4o-transcribe": {
+    "model_name": "gpt-4o-transcribe",
+    "data_dir": "data/",
+    "result_root": "results/gpt-4o-transcribe",
+    "max_parallel": 4,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "fleurs",
+    "env_exports": {
+      "OPENAI_API_KEY": "${OPENAI_API_KEY}"
+    },
+    "inline_env_vars": {
+      "OPENAI_ASR_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "fleurs/run_eval_gpt_audio": {
+    "model_name": "gpt-audio",
+    "data_dir": "data/",
+    "result_root": "results/gpt-audio",
+    "max_parallel": 4,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "fleurs",
+    "env_exports": {
+      "OPENAI_API_KEY": "${OPENAI_API_KEY}"
+    },
+    "inline_env_vars": {
+      "OPENAI_ASR_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "fleurs/run_eval_qwen_2_audio": {
+    "model_name": "qwen2-audio",
+    "data_dir": "data/",
+    "result_root": "results/qwen2-audio",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "fleurs",
+    "env_exports": {},
+    "inline_env_vars": {},
+    "accelerate": {
+      "config_file": "run_eval/default-accelerate.yml"
+    }
+  },
+  "fleurs/run_eval_scribe_v1": {
+    "model_name": "scribe_v1",
+    "data_dir": "data/",
+    "result_root": "results/scribe_v1",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "fleurs",
+    "env_exports": {
+      "ELEVENLABS_API_KEY": "${ELEVENLABS_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "fleurs/run_eval_whisper_large_v3": {
+    "model_name": "whisper-large-v3",
+    "data_dir": "data/",
+    "result_root": "results/whisper-large-v3",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "fleurs",
+    "env_exports": {},
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "ood_acoustic_conv/run_eval_deepgram_v2": {
+    "model_name": "deepgram_v2",
+    "data_dir": "data/",
+    "result_root": "results/deepgram_v2",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "DEEPGRAM_API_KEY": "${DEEPGRAM_API_KEY}"
+    },
+    "inline_env_vars": {
+      "DEEPGRAM_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "ood_acoustic_conv/run_eval_deepgram_v3": {
+    "model_name": "qwen2-audio",
+    "data_dir": "data/",
+    "result_root": "results/qwen2-audio",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "DEEPGRAM_API_KEY": "${DEEPGRAM_API_KEY}"
+    },
+    "inline_env_vars": {
+      "DEEPGRAM_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "ood_acoustic_conv/run_eval_gemini_2.5_pro": {
+    "model_name": "gemini-2.5-pro",
+    "data_dir": "data/",
+    "result_root": "results/gemini-2.5-pro",
+    "max_parallel": 4,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "ood_acoustic_conv/run_eval_gemini_3_pro": {
+    "model_name": "gemini-3-pro-preview",
+    "data_dir": "data/",
+    "result_root": "results/gemini-3-pro-preview",
+    "max_parallel": 4,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "ood_acoustic_conv/run_eval_gpt-4o-transcribe": {
+    "model_name": "gpt-4o-transcribe",
+    "data_dir": "data/",
+    "result_root": "results/gpt-4o-transcribe",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "OPENAI_API_KEY": "${OPENAI_API_KEY}"
+    },
+    "inline_env_vars": {
+      "OPENAI_ASR_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "ood_acoustic_conv/run_eval_gpt-audio": {
+    "model_name": "gpt-audio",
+    "data_dir": "data/",
+    "result_root": "results/gpt-audio",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "OPENAI_API_KEY": "${OPENAI_API_KEY}"
+    },
+    "inline_env_vars": {
+      "OPENAI_ASR_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "ood_acoustic_conv/run_eval_gpt-scribe_v1": {
+    "model_name": "scribe_v1",
+    "data_dir": "data/",
+    "result_root": "results/scribe_v1",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "ELEVENLABS_API_KEY": "${ELEVENLABS_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "ood_acoustic_conv/run_eval_parakeet_v1": {
+    "model_name": "parakeet",
+    "data_dir": "data/",
+    "result_root": "results/parakeet",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {},
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "ood_acoustic_conv/run_eval_qwen_2_audio": {
+    "model_name": "qwen2-audio",
+    "data_dir": "data/",
+    "result_root": "results/qwen2-audio",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "DEEPGRAM_API_KEY": "${DEEPGRAM_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": {
+      "config_file": "run_eval/default-accelerate.yml"
+    }
+  },
+  "ood_acoustic_conv/run_eval_qwen_asr_flash": {
+    "model_name": "qwen3-asr-flash",
+    "data_dir": "data/",
+    "result_root": "results/qwen3-asr-flash",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "QWEN3_ASR_FLASH_API_KEY": "${QWEN3_ASR_FLASH_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "ood_acoustic_conv/run_eval_whisper_large_v3": {
+    "model_name": "whisper-large-v3",
+    "data_dir": "data/",
+    "result_root": "results/whisper-large-v3",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {},
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "semantic_ood/run_eval_deepgram_v2": {
+    "model_name": "deepgram_v2",
+    "data_dir": "data/",
+    "result_root": "results/deepgram_v2",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "semantic_ood",
+    "env_exports": {
+      "DEEPGRAM_API_KEY": "${DEEPGRAM_API_KEY}"
+    },
+    "inline_env_vars": {
+      "DEEPGRAM_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "semantic_ood/run_eval_gemini_2.5_pro": {
+    "model_name": "gemini-2.5-pro",
+    "data_dir": "data/",
+    "result_root": "results/gemini-2.5-pro",
+    "max_parallel": 4,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "semantic_ood",
+    "env_exports": {
+      "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "semantic_ood/run_eval_gemini_3_pro": {
+    "model_name": "gemini-3-pro-preview",
+    "data_dir": "data/",
+    "result_root": "results/gemini-3-pro-preview",
+    "max_parallel": 4,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "semantic_ood",
+    "env_exports": {
+      "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "semantic_ood/run_eval_gpt-4o-transcribe": {
+    "model_name": "gpt-4o-transcribe",
+    "data_dir": "data/",
+    "result_root": "results/gpt-4o-transcribe",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "semantic_ood",
+    "env_exports": {
+      "OPENAI_API_KEY": "${OPENAI_API_KEY}"
+    },
+    "inline_env_vars": {
+      "OPENAI_ASR_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "semantic_ood/run_eval_gpt-scribe_v1": {
+    "model_name": "scribe_v1",
+    "data_dir": "data/",
+    "result_root": "results/scribe_v1",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "semantic_ood",
+    "env_exports": {
+      "ELEVENLABS_API_KEY": "${ELEVENLABS_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "semantic_ood/run_eval_qwen_2_audio": {
+    "model_name": "qwen2-audio",
+    "data_dir": "data/",
+    "result_root": "results/qwen2-audio",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "semantic_ood",
+    "env_exports": {},
+    "inline_env_vars": {},
+    "accelerate": {
+      "config_file": "run_eval/default-accelerate.yml"
+    }
+  },
+  "semantic_ood/run_eval_whisper_large_v3": {
+    "model_name": "whisper-large-v3",
+    "data_dir": "data/",
+    "result_root": "results/whisper-large-v3",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "semantic_ood",
+    "env_exports": {},
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "switchlingua/run_eval_deepgram_v2": {
+    "model_name": "deepgram_v2",
+    "data_dir": "data/",
+    "result_root": "results/deepgram_v2",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "DEEPGRAM_API_KEY": "${DEEPGRAM_API_KEY}"
+    },
+    "inline_env_vars": {
+      "DEEPGRAM_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "switchlingua/run_eval_gemini_2.5_pro": {
+    "model_name": "gemini-2.5-pro",
+    "data_dir": "data/",
+    "result_root": "results/gemini-2.5-pro",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+    },
+    "inline_env_vars": {
+      "DEEPGRAM_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "switchlingua/run_eval_gemini_3_pro": {
+    "model_name": "gemini-3-pro-preview",
+    "data_dir": "data/",
+    "result_root": "results/gemini-3-pro-preview",
+    "max_parallel": 4,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "switchlingua/run_eval_gpt-4o-transcribe": {
+    "model_name": "gpt-4o-transcribe",
+    "data_dir": "data/",
+    "result_root": "results/gpt-4o-transcribe",
+    "max_parallel": 4,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "OPENAI_API_KEY": "${OPENAI_API_KEY}"
+    },
+    "inline_env_vars": {
+      "OPENAI_ASR_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "switchlingua/run_eval_gpt_audio": {
+    "model_name": "gpt-audio",
+    "data_dir": "data/",
+    "result_root": "results/gpt-audio",
+    "max_parallel": 4,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "OPENAI_API_KEY": "${OPENAI_API_KEY}"
+    },
+    "inline_env_vars": {
+      "OPENAI_ASR_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "switchlingua/run_eval_qwen_2_audio": {
+    "model_name": "qwen2-audio",
+    "data_dir": "data/",
+    "result_root": "results/qwen2-audio",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {},
+    "inline_env_vars": {},
+    "accelerate": {
+      "config_file": "run_eval/default-accelerate.yml"
+    }
+  },
+  "switchlingua/run_eval_scribe_v1": {
+    "model_name": "scribe_v1",
+    "data_dir": "data/",
+    "result_root": "results/scribe_v1",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "ELEVENLABS_API_KEY": "${ELEVENLABS_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "switchlingua/run_eval_whisper_large_v3": {
+    "model_name": "whisper-large-v3",
+    "data_dir": "data/",
+    "result_root": "results/whisper-large-v3",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {},
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "fleurs_detailed/run_eval_deepgram_v2": {
+    "model_name": "deepgram_v2",
+    "data_dir": "data/",
+    "result_root": "results/deepgram_v2",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "DEEPGRAM_API_KEY": "${DEEPGRAM_API_KEY}"
+    },
+    "inline_env_vars": {
+      "DEEPGRAM_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "fleurs_detailed/run_eval_gemini_2.5_pro": {
+    "model_name": "gemini-2.5-pro",
+    "data_dir": "data/",
+    "result_root": "results/gemini-2.5-pro",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+    },
+    "inline_env_vars": {
+      "DEEPGRAM_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "fleurs_detailed/run_eval_gemini_3_pro": {
+    "model_name": "gemini-3-pro-preview",
+    "data_dir": "data/",
+    "result_root": "results/gemini-3-pro-preview",
+    "max_parallel": 4,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "fleurs_detailed/run_eval_gpt-4o-transcribe": {
+    "model_name": "gpt-4o-transcribe",
+    "data_dir": "data/",
+    "result_root": "results/gpt-4o-transcribe",
+    "max_parallel": 4,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "OPENAI_API_KEY": "${OPENAI_API_KEY}"
+    },
+    "inline_env_vars": {
+      "OPENAI_ASR_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "fleurs_detailed/run_eval_gpt_audio": {
+    "model_name": "gpt-audio",
+    "data_dir": "data/",
+    "result_root": "results/gpt-audio",
+    "max_parallel": 4,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "OPENAI_API_KEY": "${OPENAI_API_KEY}"
+    },
+    "inline_env_vars": {
+      "OPENAI_ASR_LANGUAGE": "LANGUAGE"
+    },
+    "accelerate": null
+  },
+  "fleurs_detailed/run_eval_qwen_2_audio": {
+    "model_name": "qwen2-audio",
+    "data_dir": "data/",
+    "result_root": "results/qwen2-audio",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {},
+    "inline_env_vars": {},
+    "accelerate": {
+      "config_file": "run_eval/default-accelerate.yml"
+    }
+  },
+  "fleurs_detailed/run_eval_scribe_v1": {
+    "model_name": "scribe_v1",
+    "data_dir": "data/",
+    "result_root": "results/scribe_v1",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "ELEVENLABS_API_KEY": "${ELEVENLABS_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "fleurs_detailed/run_eval_whisper_large_v3": {
+    "model_name": "whisper-large-v3",
+    "data_dir": "data/",
+    "result_root": "results/whisper-large-v3",
+    "max_parallel": 1,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {},
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "accent/run_eval_scribe_v2": {
+    "model_name": "scribe_v2",
+    "data_dir": "data/",
+    "result_root": "results/scribe_v2",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "ELEVENLABS_API_KEY": "${ELEVENLABS_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "fleurs/run_eval_scribe_v2": {
+    "model_name": "scribe_v2",
+    "data_dir": "data/",
+    "result_root": "results/scribe_v2",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "fleurs",
+    "env_exports": {
+      "ELEVENLABS_API_KEY": "${ELEVENLABS_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "semantic_ood/run_eval_scribe_v2": {
+    "model_name": "scribe_v2",
+    "data_dir": "data/",
+    "result_root": "results/scribe_v2",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "semantic_ood",
+    "env_exports": {
+      "ELEVENLABS_API_KEY": "${ELEVENLABS_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "ood_acoustic_conv/run_eval_scribe_v2": {
+    "model_name": "scribe_v2",
+    "data_dir": "data/",
+    "result_root": "results/scribe_v2",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "ELEVENLABS_API_KEY": "${ELEVENLABS_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  },
+  "switchlingua/run_eval_scribe_v2": {
+    "model_name": "scribe_v2",
+    "data_dir": "data/",
+    "result_root": "results/scribe_v2",
+    "max_parallel": 2,
+    "wer_method": "qwen",
+    "seed": 42,
+    "parser_type": "standard",
+    "env_exports": {
+      "ELEVENLABS_API_KEY": "${ELEVENLABS_API_KEY}"
+    },
+    "inline_env_vars": {},
+    "accelerate": null
+  }
+}

@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "WildASR"
+version = "0.1.0"
+description = "Multilingual ASR evaluation benchmark."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "click>=8.1",
+  "dashscope>=1.0",
+  "editdistance>=0.8.1",
+  "elevenlabs>=2.0",
+  "evaluate>=0.4",
+  "google-genai>=1.0",
+  "jiwer>=3.1",
+  "mozcpy>=0.2",
+  "numpy>=1.26",
+  "openai>=2.0",
+  "OpenCC>=1.1.9",
+  "pyarrow>=14",
+  "python-dotenv>=1.0",
+  "RapidFuzz>=3.0",
+  "regex>=2024.0.0",
+  "requests>=2.31",
+  "soundfile>=0.12",
+  "tenacity>=8.2",
+  "torch",
+  "tqdm>=4.66",
+  "transformers>=4.40",
+  "WeTextProcessing>=1.0.4.1",
+  "whisper_normalizer>=0.1.12",
+]
+
+[project.optional-dependencies]
+all = [
+  "accelerate>=0.30",
+  "dashscope>=1.0",
+  "elevenlabs>=2.0",
+  "google-genai>=1.0",
+  "huggingface_hub>=0.23",
+  "nemo-toolkit>=2.0",
+  "openai>=2.0",
+  "soundfile>=0.12",
+  "torch",
+  "transformers>=4.40",
+]
+
+[project.scripts]
+wildasr-eval = "run_eval.eval:cli"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["run_eval*"]
+
+[tool.setuptools.package-data]
+run_eval = ["plans.json", "default-accelerate.yml"]
