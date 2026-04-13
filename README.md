@@ -218,9 +218,9 @@ WildASR uses HuggingFace-compatible parquet files with the following schema:
 ```bibtex
 @misc{wildasr2026,
   title   = {Back to Basics: Revisiting ASR in the Age of Voice Agents},
-  author  = {Geeyang Tay and Wentao Ma and Jaewon Lee and Yuzhi Tang and Daniel Lee and Weisu Yin and Dongming Shen and Yi Zhu and Mu Li and Alex Smola},
+  author  = {Geeyang Tay and Wentao Ma and Jaewon Lee and Yuzhi Tang and Daniel Lee and Weisu Yin and Dongming Shen and Silin Meng and Yi Zhu and Mu Li and Alex Smola},
   year    = {2026},
-  note    = {arXiv:TODO}
+  note    = {arXiv:2603.25727}
 }
 ```
 
